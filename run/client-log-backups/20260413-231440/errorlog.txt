@@ -1,0 +1,502 @@
+  
+[2026/4/12 18:23:55] resource加载资源为null，路径为：PostProcessing/NormalPost
+[2026/4/12 18:23:59] 发送协议失败，设置error标志位，以便抛出socketerror事件
+[2026/4/12 18:23:59] SocketError  m_errorMsg = NetworkUnreachable
+[2026/4/12 18:24:17] 字符串读取失败:
+[2026/4/12 18:24:17] 105:此协议前后端不一致
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/SocketManager:353: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/12 18:25:44] 字符串读取失败:
+[2026/4/12 18:25:44] 105:此协议前后端不一致
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/SocketManager:353: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/12 20:52:42] resource加载资源为null，路径为：PostProcessing/NormalPost
+[2026/4/12 20:52:46] 发送协议失败，设置error标志位，以便抛出socketerror事件
+[2026/4/12 20:52:46] SocketError  m_errorMsg = NetworkUnreachable
+[2026/4/12 20:58:26] resource加载资源为null，路径为：PostProcessing/NormalPost
+[2026/4/12 20:58:30] 发送协议失败，设置error标志位，以便抛出socketerror事件
+[2026/4/12 20:58:30] SocketError  m_errorMsg = NetworkUnreachable
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:54
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:1
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:1
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:20
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:270
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:38
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:108
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:14
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:19567
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:25441
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:27693
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:130
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:6374
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:10242
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:3660
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:28515
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:24940
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:11569
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:36
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:92
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:7936
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:255
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/godequipment/GodArmorBean:39: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:468: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:1
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:3
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:1
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:1001002
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:5
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:42:37] 消息为空，请查看是否注册，Id:255
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/BaseMessage:464: in function 'readMessageList2List'
+	GameSystem/Game/Message/player/PlayerNameBean:82: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/player/PlayerNameHeadBean:140: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ChatPlayerBean:99: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:358: in function 'readBean'
+	GameSystem/Game/Message/gchat/ResChatInfo:47: in function 'reading'
+	Core/Engine/Net/Sockets/BaseMessage:1985: in function 'read'
+	Core/Engine/Net/Sockets/SocketManager:351: in function <Core/Engine/Net/Sockets/SocketManager:325>
+
+[2026/4/13 20:43:08] 2518:此协议前后端不一致
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:103: in function 'LogError'
+	Core/Engine/Net/Sockets/SocketManager:353: in function <Core/Engine/Net/Sockets/SocketManager:325>
+

@@ -1,0 +1,6 @@
+./dispatch.go
+./generated_register.go
+./handlers.go
+./registry.go
+./routes_gen.go
+./types.go

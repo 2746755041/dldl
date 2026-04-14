@@ -1,0 +1,400 @@
+[2026/4/12 20:58:26] 设备型号：System Product Name (ASUS) CPU型号： 显卡型号：NVIDIA GeForce RTX 5070 Ti 内存：48478 显存：15995 系统版本：Windows 10  (10.0.0) 64bit
+[2026/4/12 20:58:26] WwiseMgr 创建Wwise根节点
+[2026/4/12 20:58:26] 设置UI屏幕适配比例：分辨率-(1560.0, 720.0) 匹配模式-MatchWidthOrHeight 匹配值-1
+[2026/4/12 20:58:26] SetMute , VideoPath  : videos/login.mp4 , isLoaded : True, mute : False
+[2026/4/12 20:58:26] SetVolume , VideoPath  : videos/login.mp4 , isLoaded : True, volume : 1
+[2026/4/12 20:58:26] 加载资源：PostProcessing/NormalPost
+[2026/4/12 20:58:26] 设置UI屏幕适配比例：分辨率-(1560.0, 720.0) 匹配模式-MatchWidthOrHeight 匹配值-1
+[2026/4/12 20:58:27] 上报点击流：http://127.0.0.1:18080/click?time=1775998707006&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100003
+[2026/4/12 20:58:27] F_LoadFile:http://127.0.0.1:18080/click?time=1775998707006&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100003
+[2026/4/12 20:58:27] F_LoadFile:file:///C:/Program Files (x86)/37dldl_hsdj/dldl_hsdj_Data/StreamingAssets/abVer.xml
+[2026/4/12 20:58:27] ResDownloadView Start
+[2026/4/12 20:58:27] 上报点击流：http://127.0.0.1:18080/click?time=1775998707286&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100005
+[2026/4/12 20:58:27] F_LoadFile:http://127.0.0.1:18080/click?time=1775998707286&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100005
+[2026/4/12 20:58:27] 加载本地版本文件
+[2026/4/12 20:58:27] 加载网络版本文件
+[2026/4/12 20:58:27] F_LoadFile:http://127.0.0.1:18080/pc_prod/ver.txt?guid=d6ae3b86-7966-404a-b88f-68be94d3c1fe
+[2026/4/12 20:58:27] 加载VerInfo
+[2026/4/12 20:58:27] 网上版本文件解析失败 apk
+[2026/4/12 20:58:27] 网上版本文件解析失败 plat
+[2026/4/12 20:58:27] 加载配置版本文件
+[2026/4/12 20:58:27] 加载lua版本文件
+[2026/4/12 20:58:27] 加载ab版本文件
+[2026/4/12 20:58:27] 加载ab80版本文件
+[2026/4/12 20:58:27] 网络版本检测完成
+[2026/4/12 20:58:27] 开始检测强更
+[2026/4/12 20:58:27] 开始资源更新检测
+[2026/4/12 20:58:29] 加载公用资源包：commontex/commonmapstex
+[2026/4/12 20:58:29] 公用资源包加载成功：commontex/commonmapstex
+[2026/4/12 20:58:29] 加载公用资源包：commontex/commonmodeltex
+[2026/4/12 20:58:29] 公用资源包加载成功：commontex/commonmodeltex
+[2026/4/12 20:58:29] 加载公用资源包：commontex/commoneffecttex
+[2026/4/12 20:58:29] 公用资源包加载成功：commontex/commoneffecttex
+[2026/4/12 20:58:29] 加载公用资源包：common/shader/shaderglobalproperties
+[2026/4/12 20:58:29] 公用资源包加载成功：common/shader/shaderglobalproperties
+[2026/4/12 20:58:29] 加载公用资源包：shader/shader
+[2026/4/12 20:58:29] 公用资源包加载成功：shader/shader
+[2026/4/12 20:58:29] 加载公用资源包：postprocessing/postprocessresources
+[2026/4/12 20:58:29] 公用资源包加载成功：postprocessing/postprocessresources
+[2026/4/12 20:58:29] 加载公用资源包：common
+[2026/4/12 20:58:29] 公用资源包加载成功：common
+[2026/4/12 20:58:29] 加载公用资源包：postprocessing/postprocessasset
+[2026/4/12 20:58:29] 公用资源包加载成功：postprocessing/postprocessasset
+[2026/4/12 20:58:29] 加载公用资源包：playable/timeLine
+[2026/4/12 20:58:29] 公用资源包加载成功：playable/timeLine
+[2026/4/12 20:58:29] 加载公用资源包：atlas/comm
+[2026/4/12 20:58:29] 公用资源包加载成功：atlas/comm
+[2026/4/12 20:58:29] 加载公用资源包：atlas/skills
+[2026/4/12 20:58:29] 公用资源包加载成功：atlas/skills
+[2026/4/12 20:58:29] 加载公用资源包：atlas/bag
+[2026/4/12 20:58:29] 公用资源包加载成功：atlas/bag
+[2026/4/12 20:58:29] 加载公用资源包：atlas/face
+[2026/4/12 20:58:30] 公用资源包加载成功：atlas/face
+[2026/4/12 20:58:30] 加载公用资源包：atlas/hunhuanicon
+[2026/4/12 20:58:30] 公用资源包加载成功：atlas/hunhuanicon
+[2026/4/12 20:58:30] 加载公用ab结束
+[2026/4/12 20:58:30] Init lua state cost: 0.02703857
+[2026/4/12 20:58:30] 5.557256 lua OpenThridLib and tolua bind start time
+[2026/4/12 20:58:30] LuaState start
+[2026/4/12 20:58:30] 5.629768lua OpenThridLib and tolua bind end time
+[2026/4/12 20:58:30] 5.62978 lua preload mus script start time
+[2026/4/12 20:58:30] 5.762943 lua preload mus script end time
+[2026/4/12 20:58:30] 5.763131 lua mus BeginAddSingleton script start time
+[2026/4/12 20:58:30] 5.763961 lua mus BeginAddSingleton script end time
+[2026/4/12 20:58:30] Core/Main/LuaGlobal:401: field or property InitDynamicAtlas does not exist
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:35: in function 'Log'
+	Core/Main/LuaGlobal:393: in function 'IsBridgeFunctionExist'
+	Core/Main/LuaInitializer:12: in function 'GameStartInit'
+	Core/Main/LuaGlobal:52: in function <Core/Main/LuaGlobal:47>
+
+[2026/4/12 20:58:30] 加载资源：UI/Loading/WinLoading
+[2026/4/12 20:58:30] 加载资源：UI/Plot/WinPlotDialog
+[2026/4/12 20:58:30] 加载资源：UI/Plot/WinPlotSceneDialog
+[2026/4/12 20:58:30] 加载资源：UI/NoviceGuide/WinNoviceGuide
+[2026/4/12 20:58:30] 加载资源：UI/Common/WinEmptyBlock
+[2026/4/12 20:58:30] 加载资源：UI/Dungeon/WinDungeonCameraForces
+[2026/4/12 20:58:30] 加载资源：UI/Common/WinCommonCloudMask
+[2026/4/12 20:58:30] 加载资源：UI/Plot/WinPlotUI
+[2026/4/12 20:58:30] 加载资源：UI/Mainui/WinMainUI
+[2026/4/12 20:58:30] 加载资源：WwiseSetting/AkWwiseInitializationSettings
+[2026/4/12 20:58:30] 加载资源：UI/WinClickEffect
+[2026/4/12 20:58:30] 5.950327 lua mus EndAddSingleton script start time
+[2026/4/12 20:58:30] 5.95036 lua mus EndAddSingleton script end time
+[2026/4/12 20:58:30] lua初始化完毕
+[2026/4/12 20:58:30] 加载资源：UI/Login/WinLogin
+[2026/4/12 20:58:30] 加载资源：Common/Shader/ShaderRtProperties_0
+[2026/4/12 20:58:30] 加载资源：atlas/denglu
+[2026/4/12 20:58:30] 加载资源：atlas/hunshi
+[2026/4/12 20:58:30] 加载资源：atlas/loading
+[2026/4/12 20:58:30] 加载资源：texture/login/login_bg
+[2026/4/12 20:58:30] 加载资源：texture/loading/loading_3
+[2026/4/12 20:58:30] 加载资源：atlas/duihuakuang
+[2026/4/12 20:58:30] 加载资源：atlas/yindao
+[2026/4/12 20:58:30] 加载资源：texture/comm/circlemask
+[2026/4/12 20:58:30] 加载资源：texture/comm/rectmask
+[2026/4/12 20:58:30] 加载资源：atlas/kasi
+[2026/4/12 20:58:30] 加载资源：atlas/head
+[2026/4/12 20:58:30] 加载资源：atlas/headframe
+[2026/4/12 20:58:30] 加载资源：atlas/hunguicon
+[2026/4/12 20:58:30] 加载资源：atlas/liaotian
+[2026/4/12 20:58:30] 加载资源：atlas/mainui
+[2026/4/12 20:58:30] 加载资源：atlas/npcfunctionicon
+[2026/4/12 20:58:30] 加载资源：atlas/shenzhuangicon
+[2026/4/12 20:58:30] 加载资源：atlas/xuanshangsaodang
+[2026/4/12 20:58:30] 加载资源：atlas/zongmenhongbao
+[2026/4/12 20:58:30] 加载资源：texture/mainui/mainui_bg_0018
+[2026/4/12 20:58:30] socket异常：最后解析的协议：0, 最后发送的协议：695, errorMsg: NetworkUnreachable , isConnect: false , isLinking: false , isRelinking: false
+[2026/4/12 20:58:30] 加载资源：wwisesetting/android
+[2026/4/12 20:58:30] 加载资源：wwisesetting/ios
+[2026/4/12 20:58:30] 加载资源：wwisesetting/mac
+[2026/4/12 20:58:30] 加载资源：wwisesetting/windows
+[2026/4/12 20:58:30] 加载资源：UIEffect/pre_eff_dlz_01
+[2026/4/12 20:58:30] 加载资源：UI/Login/WinPCLoginView
+[2026/4/12 20:58:30] 加载资源：UI/SpecialMainStory/WinSpecialMainStoryChoose
+[2026/4/12 20:58:30] 上报点击流：http://127.0.0.1:18080/click?time=1775998710876&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100006
+[2026/4/12 20:58:30] F_LoadFile:http://127.0.0.1:18080/click?time=1775998710876&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100006
+[2026/4/12 20:58:30] 加载资源：atlas/xinshouyindao
+[2026/4/12 20:58:30] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0001
+[2026/4/12 20:58:30] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0002
+[2026/4/12 20:58:30] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0003
+[2026/4/12 20:58:30] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0004
+[2026/4/12 20:58:30] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0005
+[2026/4/12 20:58:30] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0006
+[2026/4/12 20:58:30] 加载资源：texture/xinshouyindao/xinshouyindao_zw_0001
+[2026/4/12 20:58:30] 加载资源：texture/xinshouyindao/xinshouyindao_zw_0002
+[2026/4/12 20:58:30] 开始获取PC登录码：https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcode?time=1775998710&sign=ccc902c8825d7d093310640689eefc3a
+[2026/4/12 20:58:30] F_LoadFile:https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcode?time=1775998710&sign=ccc902c8825d7d093310640689eefc3a
+[2026/4/12 20:58:32] 检查扫码PC登录结果：https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcodeStatus?time=1775998712&code=qr-local-auto-login&sign=dccb969743e9ccb777610acd9cb7d9ed
+[2026/4/12 20:58:32] F_LoadFile:https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcodeStatus?time=1775998712&code=qr-local-auto-login&sign=dccb969743e9ccb777610acd9cb7d9ed
+[2026/4/12 20:58:34] 检查扫码PC登录结果：https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcodeStatus?time=1775998714&code=qr-local-auto-login&sign=1f5bc2d1c9601a5fc7ea0a1939dd3555
+[2026/4/12 20:58:34] F_LoadFile:https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcodeStatus?time=1775998714&code=qr-local-auto-login&sign=1f5bc2d1c9601a5fc7ea0a1939dd3555
+[2026/4/12 20:58:35] 上报点击流：http://127.0.0.1:18080/click?time=1775998715004&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100008
+[2026/4/12 20:58:35] F_LoadFile:http://127.0.0.1:18080/click?time=1775998715004&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100008
+[2026/4/12 20:58:35] unity ReceiveLoginData:local_tester-local-token__1009416__0
+[2026/4/12 20:58:35] F_DownLateRes C#, isStop : True
+[2026/4/12 20:58:35] 开始获取导量信息：http://127.0.0.1:18080/v1/dlapp/37wan/client/login/guide?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&token=local_tester-local-token&os=pc
+[2026/4/12 20:58:35] 上报点击流：http://127.0.0.1:18080/click?time=1775998715005&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100009
+[2026/4/12 20:58:35] F_LoadFile:http://127.0.0.1:18080/click?time=1775998715005&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100009
+[2026/4/12 20:58:35] 上报点击流：http://127.0.0.1:18080/click?time=1775998715005&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=设备型号：System Product Name (ASUS) CPU型号： 显卡型号：NVIDIA GeForce RTX 5070 Ti 内存：48478 系统版本：Windows 10  (10.0.0) 64bit 当前画质：PC
+[2026/4/12 20:58:35] F_LoadFile:http://127.0.0.1:18080/click?time=1775998715005&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=设备型号：System Product Name (ASUS) CPU型号： 显卡型号：NVIDIA GeForce RTX 5070 Ti 内存：48478 系统版本：Windows 10  (10.0.0) 64bit 当前画质：PC
+[2026/4/12 20:58:35] F_LoadFile:http://127.0.0.1:18080/v1/dlapp/37wan/client/login/guide?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&token=local_tester-local-token&os=pc
+[2026/4/12 20:58:35] 获取到导量信息：{"code":0,"data":{"account":"local_tester","ext3":"{\"returnRoleServerIdList\":[],\"popupReturnServerWindow\":false,\"inherit\":false}","sign":"guide-sign-local_tester"},"msg":"success","state":0,"success":true}
+[2026/4/12 20:58:35] 上报点击流：http://127.0.0.1:18080/click?time=1775998715042&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100010
+[2026/4/12 20:58:35] F_LoadFile:http://127.0.0.1:18080/click?time=1775998715042&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100010
+[2026/4/12 20:58:35] 设置是否拥有VIP继承:false
+[2026/4/12 20:58:35] 设置是否拥有钻石返利继承:false
+[2026/4/12 20:58:35] 设置是否是回流玩家:false
+[2026/4/12 20:58:35] 设置是否显示首次弹窗:false
+[2026/4/12 20:58:35] 设置是否显示二次弹窗:false
+[2026/4/12 20:58:35] 通用请求登录数据：https://res.dlapp.lansors.com/oreo_oss/prod/3ysu2myre6ahogby/copyright_info/1009416_0.json
+[2026/4/12 20:58:35] F_LoadFile:https://res.dlapp.lansors.com/oreo_oss/prod/3ysu2myre6ahogby/copyright_info/1009416_0.json
+[2026/4/12 20:58:35] 上报点击流：http://127.0.0.1:18080/click?time=1775998715044&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100011
+[2026/4/12 20:58:35] F_LoadFile:http://127.0.0.1:18080/click?time=1775998715044&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100011
+[2026/4/12 20:58:35] 开始获取游戏公告：http://127.0.0.1:18080/oreo/v1/dlapp/37wan/client/notice?gid=1009416&pid=0
+[2026/4/12 20:58:35] F_LoadFile:http://127.0.0.1:18080/oreo/v1/dlapp/37wan/client/notice?gid=1009416&pid=0
+[2026/4/12 20:58:38] F_DownLateRes C#, isStop : True
+[2026/4/12 20:58:38] 上报点击流：http://127.0.0.1:18080/click?time=1775998718467&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100012
+[2026/4/12 20:58:38] F_LoadFile:http://127.0.0.1:18080/click?time=1775998718467&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100012
+[2026/4/12 20:58:38] 加载资源：UI/Login/WinSelServer
+[2026/4/12 20:58:38] 开始获取已有角色的服务器列表：http://127.0.0.1:18080/v1/dlapp/37wan/client/main/roles?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/12 20:58:38] F_LoadFile:http://127.0.0.1:18080/v1/dlapp/37wan/client/main/roles?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/12 20:58:38] 开始获取推荐服务器列表：http://127.0.0.1:18080/v1/dlapp/37wan/client/main/recommend?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/12 20:58:38] F_LoadFile:http://127.0.0.1:18080/v1/dlapp/37wan/client/main/recommend?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/12 20:58:38] 加载资源：atlas/qufuxuanze
+[2026/4/12 20:58:38] 加载资源：texture/comm/comm_bg_0012
+[2026/4/12 20:58:38] 获取到已有角色的服务器列表信息：{"code":0,"data":{"serverRoleList":[{"rolesInfoList":[{"appearance":0,"head":0,"headFrame":0,"lastLoginTime":1775998418469,"level":20,"playerName":"本地唐三"}],"server":{"banCreateRole":false,"cdn":false,"domain":"127.0.0.1","fightPower":8888,"gameHost":"127.0.0.1","gatewayAddress":"127.0.0.1:9000","host":"127.0.0.1","id":1,"ip":"127.0.0.1","loginToken":"local_tester-local-token","maintain":false,"name":"本地联调服","newServer":true,"openTime":1775912318469,"playerId":187568100000000001,"playerLevel":20,"playerName":"本地唐三","port":9000,"reLoginToken":"local_tester-local-token","recommend":true,"roleLevel":20,"roleName":"本地唐三","roleNum":1,"serverId":1,"serverIp":"127.0.0.1","serverName":"本地联调服","serverPort":9000,"server_id":1,"server_ip":"127.0.0.1","server_name":"本地联调服","server_port":9000,"sid":1,"socketPort":9000,"socket_port":9000,"state":1,"status":1,"token":"local_tester-local-token","url":"127.0.0.1:9000","zoneId":1,"zoneName":"本地分区","zoneOrder":1,"zone_id":1}}]},"msg":"success","state":0,"success":true}
+[2026/4/12 20:58:38] 获取到推荐服务器列表信息：{"code":0,"data":{"servers":[{"banCreateRole":false,"cdn":false,"domain":"127.0.0.1","fightPower":8888,"gameHost":"127.0.0.1","gatewayAddress":"127.0.0.1:9000","host":"127.0.0.1","id":1,"ip":"127.0.0.1","loginToken":"local_tester-local-token","maintain":false,"name":"本地联调服","newServer":true,"openTime":1775912318470,"playerId":187568100000000001,"playerLevel":20,"playerName":"本地唐三","port":9000,"reLoginToken":"local_tester-local-token","recommend":true,"roleLevel":20,"roleName":"本地唐三","roleNum":1,"serverId":1,"serverIp":"127.0.0.1","serverName":"本地联调服","serverPort":9000,"server_id":1,"server_ip":"127.0.0.1","server_name":"本地联调服","server_port":9000,"sid":1,"socketPort":9000,"socket_port":9000,"state":1,"status":1,"token":"local_tester-local-token","url":"127.0.0.1:9000","zoneId":1,"zoneName":"本地分区","zoneOrder":1,"zone_id":1}]},"msg":"success","servers":[{"banCreateRole":false,"cdn":false,"domain":"127.0.0.1","fightPower":8888,"gameHost":"127.0.0.1","gatewayAddress":"127.0.0.1:9000","host":"127.0.0.1","id":1,"ip":"127.0.0.1","loginToken":"local_tester-local-token","maintain":false,"name":"本地联调服","newServer":true,"openTime":1775912318470,"playerId":187568100000000001,"playerLevel":20,"playerName":"本地唐三","port":9000,"reLoginToken":"local_tester-local-token","recommend":true,"roleLevel":20,"roleName":"本地唐三","roleNum":1,"serverId":1,"serverIp":"127.0.0.1","serverName":"本地联调服","serverPort":9000,"server_id":1,"server_ip":"127.0.0.1","server_name":"本地联调服","server_port":9000,"sid":1,"socketPort":9000,"socket_port":9000,"state":1,"status":1,"token":"local_tester-local-token","url":"127.0.0.1:9000","zoneId":1,"zoneName":"本地分区","zoneOrder":1,"zone_id":1}],"state":0,"success":true}
+[2026/4/12 20:58:38] 开始获取分区列表：http://127.0.0.1:18080/v1/dlapp/37wan/client/main/zones?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&token=local_tester-local-token&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/12 20:58:38] F_LoadFile:http://127.0.0.1:18080/v1/dlapp/37wan/client/main/zones?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&token=local_tester-local-token&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/12 20:58:38] 获取到分区列表信息：{"code":0,"data":{"zones":[{"id":1,"list":[],"name":"本地分区","servers":[],"zoneId":1,"zoneName":"本地分区","zoneOrder":1,"zone_id":1}]},"msg":"success","state":0,"success":true,"zones":[{"id":1,"list":[],"name":"本地分区","servers":[],"zoneId":1,"zoneName":"本地分区","zoneOrder":1,"zone_id":1}]}
+[2026/4/12 20:58:39] 上报点击流：http://127.0.0.1:18080/click?time=1775998719765&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100013
+[2026/4/12 20:58:39] F_LoadFile:http://127.0.0.1:18080/click?time=1775998719765&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100013
+[2026/4/12 20:58:41] F_DownLateRes C#, isStop : True
+[2026/4/12 20:58:41] 上报点击流：http://127.0.0.1:18080/click?time=1775998721581&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100015
+[2026/4/12 20:58:41] F_LoadFile:http://127.0.0.1:18080/click?time=1775998721581&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100015
+[2026/4/12 20:58:41] 开始向网站登录校验：http://127.0.0.1:18080/v1/dlapp/37wan/client/login/check?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&os=pc&sign=guide-sign-local_tester&account=local_tester&cdn=True&serverId=1
+[2026/4/12 20:58:41] F_LoadFile:http://127.0.0.1:18080/v1/dlapp/37wan/client/login/check?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&os=pc&sign=guide-sign-local_tester&account=local_tester&cdn=True&serverId=1
+[2026/4/12 20:58:41] 上报点击流：http://127.0.0.1:18080/click?time=1775998721582&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100014
+[2026/4/12 20:58:41] F_LoadFile:http://127.0.0.1:18080/click?time=1775998721582&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100014
+[2026/4/12 20:58:41] 获取到登录校验信息：{"code":0,"data":{"sign":"web-check-local_tester-1-1775998721584","time":"1775998721584"},"msg":"success","state":0,"success":true}
+[2026/4/12 20:58:41] 连接Socket:ip:127.0.0.1 Port:9000
+[2026/4/12 20:58:41] 上报点击流：http://127.0.0.1:18080/click?time=1775998721587&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100017
+[2026/4/12 20:58:41] F_LoadFile:http://127.0.0.1:18080/click?time=1775998721587&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100017
+[2026/4/12 20:58:41] 当前协议版本号：2.38.8 服务器版本号：2.38.8
+[2026/4/12 20:58:41] 上报点击流：http://127.0.0.1:18080/click?time=1775998721720&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100018
+[2026/4/12 20:58:41] F_LoadFile:http://127.0.0.1:18080/click?time=1775998721720&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100018
+[2026/4/12 20:58:41] 请求登录服务器:serverId:1，账号:local_tester，是否跳过新手剧情:false
+[2026/4/12 20:58:41] 上报点击流：http://127.0.0.1:18080/click?time=1775998721721&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100019
+[2026/4/12 20:58:41] F_LoadFile:http://127.0.0.1:18080/click?time=1775998721721&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100019
+[2026/4/12 20:58:41] 进入角色:ID:187568100000000001 名字:本地唐三
+[2026/4/12 20:58:41] F_DownLateRes C#, isStop : False
+[2026/4/12 20:58:41] Event : Closing , VideoPath  : videos/login.mp4
+[2026/4/13 20:29:26] 设备型号：System Product Name (ASUS) CPU型号： 显卡型号：NVIDIA GeForce RTX 5070 Ti 内存：48478 显存：15995 系统版本：Windows 10  (10.0.0) 64bit
+[2026/4/13 20:29:26] WwiseMgr 创建Wwise根节点
+[2026/4/13 20:29:26] 设置UI屏幕适配比例：分辨率-(1560.0, 720.0) 匹配模式-MatchWidthOrHeight 匹配值-1
+[2026/4/13 20:29:26] SetMute , VideoPath  : videos/login.mp4 , isLoaded : True, mute : False
+[2026/4/13 20:29:26] SetVolume , VideoPath  : videos/login.mp4 , isLoaded : True, volume : 1
+[2026/4/13 20:29:26] 加载资源：PostProcessing/NormalPost
+[2026/4/13 20:29:27] 设置UI屏幕适配比例：分辨率-(1560.0, 720.0) 匹配模式-MatchWidthOrHeight 匹配值-1
+[2026/4/13 20:29:29] 上报点击流：http://127.0.0.1:18080/click?time=1776083369200&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100003
+[2026/4/13 20:29:29] F_LoadFile:http://127.0.0.1:18080/click?time=1776083369200&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100003
+[2026/4/13 20:29:29] F_LoadFile:file:///C:/Program Files (x86)/37dldl_hsdj/dldl_hsdj_Data/StreamingAssets/abVer.xml
+[2026/4/13 20:29:29] ResDownloadView Start
+[2026/4/13 20:29:29] 上报点击流：http://127.0.0.1:18080/click?time=1776083369468&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100005
+[2026/4/13 20:29:29] F_LoadFile:http://127.0.0.1:18080/click?time=1776083369468&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100005
+[2026/4/13 20:29:29] 加载本地版本文件
+[2026/4/13 20:29:29] 加载网络版本文件
+[2026/4/13 20:29:29] F_LoadFile:http://127.0.0.1:18080/pc_prod/ver.txt?guid=b0388c74-ba42-47fe-a13a-0fb686b01698
+[2026/4/13 20:29:29] 加载VerInfo
+[2026/4/13 20:29:29] 网上版本文件解析失败 apk
+[2026/4/13 20:29:29] 网上版本文件解析失败 plat
+[2026/4/13 20:29:29] 加载配置版本文件
+[2026/4/13 20:29:29] 加载lua版本文件
+[2026/4/13 20:29:29] 加载ab版本文件
+[2026/4/13 20:29:29] 加载ab80版本文件
+[2026/4/13 20:29:29] 网络版本检测完成
+[2026/4/13 20:29:29] 开始检测强更
+[2026/4/13 20:29:29] 开始资源更新检测
+[2026/4/13 20:29:31] 加载公用资源包：commontex/commonmapstex
+[2026/4/13 20:29:31] 公用资源包加载成功：commontex/commonmapstex
+[2026/4/13 20:29:31] 加载公用资源包：commontex/commonmodeltex
+[2026/4/13 20:29:31] 公用资源包加载成功：commontex/commonmodeltex
+[2026/4/13 20:29:31] 加载公用资源包：commontex/commoneffecttex
+[2026/4/13 20:29:31] 公用资源包加载成功：commontex/commoneffecttex
+[2026/4/13 20:29:31] 加载公用资源包：common/shader/shaderglobalproperties
+[2026/4/13 20:29:31] 公用资源包加载成功：common/shader/shaderglobalproperties
+[2026/4/13 20:29:31] 加载公用资源包：shader/shader
+[2026/4/13 20:29:31] 公用资源包加载成功：shader/shader
+[2026/4/13 20:29:31] 加载公用资源包：postprocessing/postprocessresources
+[2026/4/13 20:29:31] 公用资源包加载成功：postprocessing/postprocessresources
+[2026/4/13 20:29:31] 加载公用资源包：common
+[2026/4/13 20:29:31] 公用资源包加载成功：common
+[2026/4/13 20:29:31] 加载公用资源包：postprocessing/postprocessasset
+[2026/4/13 20:29:31] 公用资源包加载成功：postprocessing/postprocessasset
+[2026/4/13 20:29:31] 加载公用资源包：playable/timeLine
+[2026/4/13 20:29:31] 公用资源包加载成功：playable/timeLine
+[2026/4/13 20:29:31] 加载公用资源包：atlas/comm
+[2026/4/13 20:29:31] 公用资源包加载成功：atlas/comm
+[2026/4/13 20:29:31] 加载公用资源包：atlas/skills
+[2026/4/13 20:29:31] 公用资源包加载成功：atlas/skills
+[2026/4/13 20:29:31] 加载公用资源包：atlas/bag
+[2026/4/13 20:29:31] 公用资源包加载成功：atlas/bag
+[2026/4/13 20:29:31] 加载公用资源包：atlas/face
+[2026/4/13 20:29:32] 公用资源包加载成功：atlas/face
+[2026/4/13 20:29:32] 加载公用资源包：atlas/hunhuanicon
+[2026/4/13 20:29:32] 公用资源包加载成功：atlas/hunhuanicon
+[2026/4/13 20:29:32] 加载公用ab结束
+[2026/4/13 20:29:32] Init lua state cost: 0.02366066
+[2026/4/13 20:29:32] 7.398002 lua OpenThridLib and tolua bind start time
+[2026/4/13 20:29:32] LuaState start
+[2026/4/13 20:29:32] 7.551032lua OpenThridLib and tolua bind end time
+[2026/4/13 20:29:32] 7.551044 lua preload mus script start time
+[2026/4/13 20:29:33] 8.78351 lua preload mus script end time
+[2026/4/13 20:29:33] 8.78368 lua mus BeginAddSingleton script start time
+[2026/4/13 20:29:33] 8.784135 lua mus BeginAddSingleton script end time
+[2026/4/13 20:29:33] Core/Main/LuaGlobal:401: field or property InitDynamicAtlas does not exist
+
+stack traceback:
+	Core/Engine/CommonSystem/Tool/DebugTool/Debuger:35: in function 'Log'
+	Core/Main/LuaGlobal:393: in function 'IsBridgeFunctionExist'
+	Core/Main/LuaInitializer:12: in function 'GameStartInit'
+	Core/Main/LuaGlobal:52: in function <Core/Main/LuaGlobal:47>
+
+[2026/4/13 20:29:34] 加载资源：UI/Loading/WinLoading
+[2026/4/13 20:29:34] 加载资源：UI/Plot/WinPlotDialog
+[2026/4/13 20:29:34] 加载资源：UI/Plot/WinPlotSceneDialog
+[2026/4/13 20:29:34] 加载资源：UI/NoviceGuide/WinNoviceGuide
+[2026/4/13 20:29:34] 加载资源：UI/Common/WinEmptyBlock
+[2026/4/13 20:29:34] 加载资源：UI/Dungeon/WinDungeonCameraForces
+[2026/4/13 20:29:34] 加载资源：UI/Common/WinCommonCloudMask
+[2026/4/13 20:29:34] 加载资源：UI/Plot/WinPlotUI
+[2026/4/13 20:29:34] 加载资源：UI/Mainui/WinMainUI
+[2026/4/13 20:29:34] 加载资源：WwiseSetting/AkWwiseInitializationSettings
+[2026/4/13 20:29:35] 加载资源：UI/WinClickEffect
+[2026/4/13 20:29:35] 10.31658 lua mus EndAddSingleton script start time
+[2026/4/13 20:29:35] 10.31662 lua mus EndAddSingleton script end time
+[2026/4/13 20:29:35] lua初始化完毕
+[2026/4/13 20:29:35] socket异常：最后解析的协议：0, 最后发送的协议：695, errorMsg: NetworkUnreachable , isConnect: false , isLinking: false , isRelinking: false
+[2026/4/13 20:29:35] 加载资源：UI/Login/WinLogin
+[2026/4/13 20:29:35] 加载资源：Common/Shader/ShaderRtProperties_0
+[2026/4/13 20:29:35] 加载资源：atlas/denglu
+[2026/4/13 20:29:35] 加载资源：atlas/hunshi
+[2026/4/13 20:29:35] 加载资源：atlas/loading
+[2026/4/13 20:29:35] 加载资源：texture/login/login_bg
+[2026/4/13 20:29:35] 加载资源：texture/loading/loading_3
+[2026/4/13 20:29:35] 加载资源：atlas/duihuakuang
+[2026/4/13 20:29:35] 加载资源：atlas/yindao
+[2026/4/13 20:29:35] 加载资源：texture/comm/circlemask
+[2026/4/13 20:29:35] 加载资源：texture/comm/rectmask
+[2026/4/13 20:29:35] 加载资源：atlas/kasi
+[2026/4/13 20:29:35] 加载资源：atlas/head
+[2026/4/13 20:29:35] 加载资源：atlas/headframe
+[2026/4/13 20:29:35] 加载资源：atlas/hunguicon
+[2026/4/13 20:29:35] 加载资源：atlas/liaotian
+[2026/4/13 20:29:35] 加载资源：atlas/mainui
+[2026/4/13 20:29:35] 加载资源：atlas/npcfunctionicon
+[2026/4/13 20:29:35] 加载资源：atlas/shenzhuangicon
+[2026/4/13 20:29:35] 加载资源：atlas/xuanshangsaodang
+[2026/4/13 20:29:35] 加载资源：atlas/zongmenhongbao
+[2026/4/13 20:29:35] 加载资源：texture/mainui/mainui_bg_0018
+[2026/4/13 20:29:35] 加载资源：wwisesetting/android
+[2026/4/13 20:29:35] 加载资源：wwisesetting/ios
+[2026/4/13 20:29:35] 加载资源：wwisesetting/mac
+[2026/4/13 20:29:35] 加载资源：wwisesetting/windows
+[2026/4/13 20:29:35] 加载资源：UIEffect/pre_eff_dlz_01
+[2026/4/13 20:29:35] 加载资源：UI/Login/WinPCLoginView
+[2026/4/13 20:29:35] 加载资源：UI/SpecialMainStory/WinSpecialMainStoryChoose
+[2026/4/13 20:29:35] 上报点击流：http://127.0.0.1:18080/click?time=1776083375584&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100006
+[2026/4/13 20:29:35] F_LoadFile:http://127.0.0.1:18080/click?time=1776083375584&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100006
+[2026/4/13 20:29:35] 加载资源：atlas/xinshouyindao
+[2026/4/13 20:29:35] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0001
+[2026/4/13 20:29:35] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0002
+[2026/4/13 20:29:35] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0003
+[2026/4/13 20:29:35] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0004
+[2026/4/13 20:29:35] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0005
+[2026/4/13 20:29:35] 加载资源：texture/xinshouyindao/xinshouyindao_bg_0006
+[2026/4/13 20:29:35] 加载资源：texture/xinshouyindao/xinshouyindao_zw_0001
+[2026/4/13 20:29:35] 加载资源：texture/xinshouyindao/xinshouyindao_zw_0002
+[2026/4/13 20:29:35] 开始获取PC登录码：https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcode?time=1776083375&sign=380c26e4d42289cdfa67081da3311ad4
+[2026/4/13 20:29:35] F_LoadFile:https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcode?time=1776083375&sign=380c26e4d42289cdfa67081da3311ad4
+[2026/4/13 20:29:37] 检查扫码PC登录结果：https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcodeStatus?time=1776083377&code=qr-local-auto-login&sign=e748b7d4289bc6f15f531ff95e080122
+[2026/4/13 20:29:37] F_LoadFile:https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcodeStatus?time=1776083377&code=qr-local-auto-login&sign=e748b7d4289bc6f15f531ff95e080122
+[2026/4/13 20:29:39] 检查扫码PC登录结果：https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcodeStatus?time=1776083379&code=qr-local-auto-login&sign=fc5531fb66e07ef8593c6aca9dab48b3
+[2026/4/13 20:29:39] F_LoadFile:https://api-support.996a.com/api/client/dlapp/37wan/qr/getQrcodeStatus?time=1776083379&code=qr-local-auto-login&sign=fc5531fb66e07ef8593c6aca9dab48b3
+[2026/4/13 20:29:39] 上报点击流：http://127.0.0.1:18080/click?time=1776083379774&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100008
+[2026/4/13 20:29:39] F_LoadFile:http://127.0.0.1:18080/click?time=1776083379774&plat=37wan&sid=0&pid=0&gid=&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100008
+[2026/4/13 20:29:39] unity ReceiveLoginData:local_tester-local-token__1009416__0
+[2026/4/13 20:29:39] F_DownLateRes C#, isStop : True
+[2026/4/13 20:29:39] 开始获取导量信息：http://127.0.0.1:18080/v1/dlapp/37wan/client/login/guide?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&token=local_tester-local-token&os=pc
+[2026/4/13 20:29:39] 上报点击流：http://127.0.0.1:18080/click?time=1776083379774&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100009
+[2026/4/13 20:29:39] F_LoadFile:http://127.0.0.1:18080/click?time=1776083379774&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100009
+[2026/4/13 20:29:39] 上报点击流：http://127.0.0.1:18080/click?time=1776083379774&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=设备型号：System Product Name (ASUS) CPU型号： 显卡型号：NVIDIA GeForce RTX 5070 Ti 内存：48478 系统版本：Windows 10  (10.0.0) 64bit 当前画质：PC
+[2026/4/13 20:29:39] F_LoadFile:http://127.0.0.1:18080/click?time=1776083379774&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=设备型号：System Product Name (ASUS) CPU型号： 显卡型号：NVIDIA GeForce RTX 5070 Ti 内存：48478 系统版本：Windows 10  (10.0.0) 64bit 当前画质：PC
+[2026/4/13 20:29:39] F_LoadFile:http://127.0.0.1:18080/v1/dlapp/37wan/client/login/guide?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&token=local_tester-local-token&os=pc
+[2026/4/13 20:29:39] 获取到导量信息：{"code":0,"data":{"account":"local_tester","ext3":"{\"returnRoleServerIdList\":[],\"popupReturnServerWindow\":false,\"inherit\":false}","sign":"guide-sign-local_tester"},"msg":"success","state":0,"success":true}
+[2026/4/13 20:29:39] 上报点击流：http://127.0.0.1:18080/click?time=1776083379812&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100010
+[2026/4/13 20:29:39] F_LoadFile:http://127.0.0.1:18080/click?time=1776083379812&plat=37wan&sid=0&pid=0&gid=1009416&account=&traceId=9053c0353f434dfcb44419ded0bded74&type=100010
+[2026/4/13 20:29:39] 设置是否拥有VIP继承:false
+[2026/4/13 20:29:39] 设置是否拥有钻石返利继承:false
+[2026/4/13 20:29:39] 设置是否是回流玩家:false
+[2026/4/13 20:29:39] 设置是否显示首次弹窗:false
+[2026/4/13 20:29:39] 设置是否显示二次弹窗:false
+[2026/4/13 20:29:39] 通用请求登录数据：https://res.dlapp.lansors.com/oreo_oss/prod/3ysu2myre6ahogby/copyright_info/1009416_0.json
+[2026/4/13 20:29:39] F_LoadFile:https://res.dlapp.lansors.com/oreo_oss/prod/3ysu2myre6ahogby/copyright_info/1009416_0.json
+[2026/4/13 20:29:39] 上报点击流：http://127.0.0.1:18080/click?time=1776083379822&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100011
+[2026/4/13 20:29:39] F_LoadFile:http://127.0.0.1:18080/click?time=1776083379822&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100011
+[2026/4/13 20:29:39] 开始获取游戏公告：http://127.0.0.1:18080/oreo/v1/dlapp/37wan/client/notice?gid=1009416&pid=0
+[2026/4/13 20:29:39] F_LoadFile:http://127.0.0.1:18080/oreo/v1/dlapp/37wan/client/notice?gid=1009416&pid=0
+[2026/4/13 20:29:46] F_DownLateRes C#, isStop : True
+[2026/4/13 20:29:46] 上报点击流：http://127.0.0.1:18080/click?time=1776083386731&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100012
+[2026/4/13 20:29:46] F_LoadFile:http://127.0.0.1:18080/click?time=1776083386731&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100012
+[2026/4/13 20:29:46] 加载资源：UI/Login/WinSelServer
+[2026/4/13 20:29:46] 开始获取已有角色的服务器列表：http://127.0.0.1:18080/v1/dlapp/37wan/client/main/roles?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/13 20:29:46] F_LoadFile:http://127.0.0.1:18080/v1/dlapp/37wan/client/main/roles?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/13 20:29:46] 开始获取推荐服务器列表：http://127.0.0.1:18080/v1/dlapp/37wan/client/main/recommend?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/13 20:29:46] F_LoadFile:http://127.0.0.1:18080/v1/dlapp/37wan/client/main/recommend?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/13 20:29:46] 加载资源：atlas/qufuxuanze
+[2026/4/13 20:29:46] 加载资源：texture/comm/comm_bg_0012
+[2026/4/13 20:29:46] 获取到推荐服务器列表信息：{"code":0,"data":{"servers":[{"banCreateRole":false,"cdn":false,"domain":"127.0.0.1","fightPower":8888,"gameHost":"127.0.0.1","gatewayAddress":"127.0.0.1:9000","host":"127.0.0.1","id":1,"ip":"127.0.0.1","loginToken":"local_tester-local-token","maintain":false,"name":"本地联调服","newServer":true,"openTime":1775996986749,"playerId":187568100000000001,"playerLevel":20,"playerName":"本地唐三","port":9000,"reLoginToken":"local_tester-local-token","recommend":true,"roleLevel":20,"roleName":"本地唐三","roleNum":1,"serverId":1,"serverIp":"127.0.0.1","serverName":"本地联调服","serverPort":9000,"server_id":1,"server_ip":"127.0.0.1","server_name":"本地联调服","server_port":9000,"sid":1,"socketPort":9000,"socket_port":9000,"state":1,"status":1,"token":"local_tester-local-token","url":"127.0.0.1:9000","zoneId":1,"zoneName":"本地分区","zoneOrder":1,"zone_id":1}]},"msg":"success","servers":[{"banCreateRole":false,"cdn":false,"domain":"127.0.0.1","fightPower":8888,"gameHost":"127.0.0.1","gatewayAddress":"127.0.0.1:9000","host":"127.0.0.1","id":1,"ip":"127.0.0.1","loginToken":"local_tester-local-token","maintain":false,"name":"本地联调服","newServer":true,"openTime":1775996986749,"playerId":187568100000000001,"playerLevel":20,"playerName":"本地唐三","port":9000,"reLoginToken":"local_tester-local-token","recommend":true,"roleLevel":20,"roleName":"本地唐三","roleNum":1,"serverId":1,"serverIp":"127.0.0.1","serverName":"本地联调服","serverPort":9000,"server_id":1,"server_ip":"127.0.0.1","server_name":"本地联调服","server_port":9000,"sid":1,"socketPort":9000,"socket_port":9000,"state":1,"status":1,"token":"local_tester-local-token","url":"127.0.0.1:9000","zoneId":1,"zoneName":"本地分区","zoneOrder":1,"zone_id":1}],"state":0,"success":true}
+[2026/4/13 20:29:46] 获取到已有角色的服务器列表信息：{"code":0,"data":{"serverRoleList":[{"rolesInfoList":[{"appearance":0,"head":0,"headFrame":0,"lastLoginTime":1776083086751,"level":20,"playerName":"本地唐三"}],"server":{"banCreateRole":false,"cdn":false,"domain":"127.0.0.1","fightPower":8888,"gameHost":"127.0.0.1","gatewayAddress":"127.0.0.1:9000","host":"127.0.0.1","id":1,"ip":"127.0.0.1","loginToken":"local_tester-local-token","maintain":false,"name":"本地联调服","newServer":true,"openTime":1775996986751,"playerId":187568100000000001,"playerLevel":20,"playerName":"本地唐三","port":9000,"reLoginToken":"local_tester-local-token","recommend":true,"roleLevel":20,"roleName":"本地唐三","roleNum":1,"serverId":1,"serverIp":"127.0.0.1","serverName":"本地联调服","serverPort":9000,"server_id":1,"server_ip":"127.0.0.1","server_name":"本地联调服","server_port":9000,"sid":1,"socketPort":9000,"socket_port":9000,"state":1,"status":1,"token":"local_tester-local-token","url":"127.0.0.1:9000","zoneId":1,"zoneName":"本地分区","zoneOrder":1,"zone_id":1}}]},"msg":"success","state":0,"success":true}
+[2026/4/13 20:29:46] 开始获取分区列表：http://127.0.0.1:18080/v1/dlapp/37wan/client/main/zones?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&token=local_tester-local-token&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/13 20:29:46] F_LoadFile:http://127.0.0.1:18080/v1/dlapp/37wan/client/main/zones?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&token=local_tester-local-token&os=pc&sign=guide-sign-local_tester&account=local_tester
+[2026/4/13 20:29:46] 获取到分区列表信息：{"code":0,"data":{"zones":[{"id":1,"list":[],"name":"本地分区","servers":[],"zoneId":1,"zoneName":"本地分区","zoneOrder":1,"zone_id":1}]},"msg":"success","state":0,"success":true,"zones":[{"id":1,"list":[],"name":"本地分区","servers":[],"zoneId":1,"zoneName":"本地分区","zoneOrder":1,"zone_id":1}]}
+[2026/4/13 20:29:47] 上报点击流：http://127.0.0.1:18080/click?time=1776083387857&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100013
+[2026/4/13 20:29:47] F_LoadFile:http://127.0.0.1:18080/click?time=1776083387857&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100013
+[2026/4/13 20:29:49] F_DownLateRes C#, isStop : True
+[2026/4/13 20:29:49] 上报点击流：http://127.0.0.1:18080/click?time=1776083389241&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100015
+[2026/4/13 20:29:49] F_LoadFile:http://127.0.0.1:18080/click?time=1776083389241&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100015
+[2026/4/13 20:29:49] 开始向网站登录校验：http://127.0.0.1:18080/v1/dlapp/37wan/client/login/check?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&os=pc&sign=guide-sign-local_tester&account=local_tester&cdn=True&serverId=1
+[2026/4/13 20:29:49] F_LoadFile:http://127.0.0.1:18080/v1/dlapp/37wan/client/login/check?publisher=37sy&imei=9053c0353f434dfcb44419ded0bded74&gid=1009416&pid=0&clientVersion=2.2.3&serverVersion=2.38&os=pc&sign=guide-sign-local_tester&account=local_tester&cdn=True&serverId=1
+[2026/4/13 20:29:49] 上报点击流：http://127.0.0.1:18080/click?time=1776083389241&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100014
+[2026/4/13 20:29:49] F_LoadFile:http://127.0.0.1:18080/click?time=1776083389241&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100014
+[2026/4/13 20:29:49] 获取到登录校验信息：{"code":0,"data":{"sign":"web-check-local_tester-1-1776083389254","time":"1776083389254"},"msg":"success","state":0,"success":true}
+[2026/4/13 20:29:49] 连接Socket:ip:127.0.0.1 Port:9000
+[2026/4/13 20:29:49] 上报点击流：http://127.0.0.1:18080/click?time=1776083389257&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100017
+[2026/4/13 20:29:49] F_LoadFile:http://127.0.0.1:18080/click?time=1776083389257&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100017
+[2026/4/13 20:29:49] 当前协议版本号：2.38.8 服务器版本号：2.38.8
+[2026/4/13 20:29:49] 上报点击流：http://127.0.0.1:18080/click?time=1776083389390&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100018
+[2026/4/13 20:29:49] F_LoadFile:http://127.0.0.1:18080/click?time=1776083389390&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100018
+[2026/4/13 20:29:49] 请求登录服务器:serverId:1，账号:local_tester，是否跳过新手剧情:false
+[2026/4/13 20:29:49] 上报点击流：http://127.0.0.1:18080/click?time=1776083389395&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100019
+[2026/4/13 20:29:49] F_LoadFile:http://127.0.0.1:18080/click?time=1776083389395&plat=37wan&sid=0&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100019
+[2026/4/13 20:29:49] 收到消息但Lua没注册，proId：2702
+[2026/4/13 20:29:49] 收到消息但Lua没注册，proId：2518
+[2026/4/13 20:29:49] 收到消息但Lua没注册，proId：2538
+[2026/4/13 20:29:49] 进入角色:ID:187568100000000001 名字:本地唐三
+[2026/4/13 20:29:49] F_DownLateRes C#, isStop : False
+[2026/4/13 20:29:49] ResMyPlayerInfo:0,0
+[2026/4/13 20:29:49] 设备型号:System Product Name (ASUS),当前画质:5
+[2026/4/13 20:29:49] 上报点击流：http://127.0.0.1:18080/click?time=1776083389794&plat=37wan&sid=1&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100021
+[2026/4/13 20:29:49] F_LoadFile:http://127.0.0.1:18080/click?time=1776083389794&plat=37wan&sid=1&pid=0&gid=1009416&account=local_tester&traceId=9053c0353f434dfcb44419ded0bded74&type=100021
+[2026/4/13 20:29:50] Event : Closing , VideoPath  : videos/login.mp4
+[2026/4/13 20:29:52] 收到消息但Lua没注册，proId：2702
+[2026/4/13 20:29:52] ResMyPlayerInfo:0,0
+[2026/4/13 20:42:05] socket异常：最后解析的协议：2538, 最后发送的协议：637, errorMsg: NetworkUnreachable , isConnect: false , isLinking: false , isRelinking: false
+[2026/4/13 20:42:05] 加载资源：UI/Login/WinSocketConnectAlert
+[2026/4/13 20:42:05] 加载资源：UI/Login/WinSocketConnectAlert
+[2026/4/13 20:42:05] 收到消息但Lua没注册，proId：2702
+[2026/4/13 20:43:08] ResMyPlayerInfo:0,0

@@ -1,0 +1,50 @@
+syntax = "proto3";
+
+package dldl.services.activity;
+
+option go_package = "dldlserver/proto/dldl/services/activity;activitypb";
+
+import "dldl/common.proto";
+import "google/protobuf/struct.proto";
+
+service ActivityFacade {
+  rpc QueryActivityPanel(QueryActivityPanelReq) returns (QueryActivityPanelRes);
+  rpc HandleActivityMessage(HandleActivityMessageReq) returns (HandleActivityMessageRes);
+  rpc ClaimActivityReward(ClaimActivityRewardReq) returns (ClaimActivityRewardRes);
+}
+
+message QueryActivityPanelReq {
+  dldl.SessionMeta session = 1;
+  string activity_code = 2;
+}
+
+message QueryActivityPanelRes {
+  dldl.BaseResult result = 1;
+  string activity_code = 2;
+  int64 end_time_ms = 3;
+  google.protobuf.Struct panel = 4;
+}
+
+message HandleActivityMessageReq {
+  dldl.SessionMeta session = 1;
+  string activity_code = 2;
+  int32 mid = 3;
+  bytes body = 4;
+}
+
+message HandleActivityMessageRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.PushEnvelope pushes = 2;
+}
+
+message ClaimActivityRewardReq {
+  dldl.SessionMeta session = 1;
+  string activity_code = 2;
+  string reward_code = 3;
+  string claim_key = 4;
+}
+
+message ClaimActivityRewardRes {
+  dldl.BaseResult result = 1;
+  dldl.RewardPackage reward = 2;
+}

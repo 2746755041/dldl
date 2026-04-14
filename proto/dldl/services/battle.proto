@@ -1,0 +1,118 @@
+syntax = "proto3";
+
+package dldl.services.battle;
+
+option go_package = "dldlserver/proto/dldl/services/battle;battlepb";
+
+import "dldl/common.proto";
+import "dldl/models.proto";
+
+service BattleFacade {
+  rpc StartBattle(StartBattleReq) returns (StartBattleRes);
+  rpc EnterBattle(EnterBattleReq) returns (EnterBattleRes);
+  rpc QueryBattleInfo(QueryBattleInfoReq) returns (QueryBattleInfoRes);
+  rpc SkipBattle(SkipBattleReq) returns (SkipBattleRes);
+  rpc SurrenderBattle(SurrenderBattleReq) returns (SurrenderBattleRes);
+  rpc SweepBattle(SweepBattleReq) returns (SweepBattleRes);
+  rpc ReconnectBattle(ReconnectBattleReq) returns (ReconnectBattleRes);
+  rpc QueryBattleRewardList(QueryBattleRewardListReq) returns (QueryBattleRewardListRes);
+  rpc ClaimBattleReward(ClaimBattleRewardReq) returns (ClaimBattleRewardRes);
+}
+
+message StartBattleReq {
+  dldl.SessionMeta session = 1;
+  string battle_type = 2;
+  string battle_sub_type = 3;
+  string target_id = 4;
+  dldl.BattleLineup lineup = 5;
+}
+
+message StartBattleRes {
+  dldl.BaseResult result = 1;
+  uint64 battle_id = 2;
+  int64 start_time_ms = 3;
+}
+
+message EnterBattleReq {
+  dldl.SessionMeta session = 1;
+  uint64 battle_id = 2;
+}
+
+message EnterBattleRes {
+  dldl.BaseResult result = 1;
+  uint64 battle_id = 2;
+  dldl.BattleSnapshot battle_snapshot = 3;
+}
+
+message QueryBattleInfoReq {
+  dldl.SessionMeta session = 1;
+  uint64 battle_id = 2;
+}
+
+message QueryBattleInfoRes {
+  dldl.BaseResult result = 1;
+  dldl.BattleSnapshot battle_snapshot = 2;
+}
+
+message SkipBattleReq {
+  dldl.SessionMeta session = 1;
+  uint64 battle_id = 2;
+}
+
+message SkipBattleRes {
+  dldl.BaseResult result = 1;
+}
+
+message SurrenderBattleReq {
+  dldl.SessionMeta session = 1;
+  uint64 battle_id = 2;
+}
+
+message SurrenderBattleRes {
+  dldl.BaseResult result = 1;
+}
+
+message SweepBattleReq {
+  dldl.SessionMeta session = 1;
+  string battle_type = 2;
+  string target_id = 3;
+  int32 times = 4;
+}
+
+message SweepBattleRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.RewardPackage rewards = 2;
+  repeated dldl.BattleSweepBean sweeps = 3;
+}
+
+message ReconnectBattleReq {
+  dldl.SessionMeta session = 1;
+  uint64 battle_id = 2;
+}
+
+message ReconnectBattleRes {
+  dldl.BaseResult result = 1;
+  uint64 battle_id = 2;
+  dldl.BattleSnapshot battle_snapshot = 3;
+  int64 remain_ms = 4;
+}
+
+message QueryBattleRewardListReq {
+  dldl.SessionMeta session = 1;
+}
+
+message QueryBattleRewardListRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.RewardPackage rewards = 2;
+}
+
+message ClaimBattleRewardReq {
+  dldl.SessionMeta session = 1;
+  string claim_key = 2;
+  string reward_ref = 3;
+}
+
+message ClaimBattleRewardRes {
+  dldl.BaseResult result = 1;
+  dldl.RewardPackage reward = 2;
+}

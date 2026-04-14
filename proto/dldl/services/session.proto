@@ -1,0 +1,65 @@
+syntax = "proto3";
+
+package dldl.services.session;
+
+option go_package = "dldlserver/proto/dldl/services/session;sessionpb";
+
+import "dldl/common.proto";
+
+service SessionRouter {
+  rpc BindSession(BindSessionReq) returns (BindSessionRes);
+  rpc UnbindSession(UnbindSessionReq) returns (UnbindSessionRes);
+  rpc LocateRole(LocateRoleReq) returns (LocateRoleRes);
+  rpc BindSceneNode(BindSceneNodeReq) returns (BindSceneNodeRes);
+  rpc BindBattleNode(BindBattleNodeReq) returns (BindBattleNodeRes);
+}
+
+message BindSessionReq {
+  dldl.SessionMeta session = 1;
+}
+
+message BindSessionRes {
+  dldl.BaseResult result = 1;
+}
+
+message UnbindSessionReq {
+  string session_id = 1;
+  uint64 role_id = 2;
+  int32 zone_id = 3;
+}
+
+message UnbindSessionRes {
+  dldl.BaseResult result = 1;
+}
+
+message LocateRoleReq {
+  int32 zone_id = 1;
+  uint64 role_id = 2;
+}
+
+message LocateRoleRes {
+  dldl.BaseResult result = 1;
+  dldl.SessionMeta session = 2;
+  string scene_node_id = 3;
+  string battle_node_id = 4;
+}
+
+message BindSceneNodeReq {
+  int32 zone_id = 1;
+  uint64 role_id = 2;
+  string scene_node_id = 3;
+}
+
+message BindSceneNodeRes {
+  dldl.BaseResult result = 1;
+}
+
+message BindBattleNodeReq {
+  int32 zone_id = 1;
+  uint64 role_id = 2;
+  string battle_node_id = 3;
+}
+
+message BindBattleNodeRes {
+  dldl.BaseResult result = 1;
+}

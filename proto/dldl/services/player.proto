@@ -1,0 +1,169 @@
+syntax = "proto3";
+
+package dldl.services.player;
+
+option go_package = "dldlserver/proto/dldl/services/player;playerpb";
+
+import "dldl/common.proto";
+import "dldl/models.proto";
+
+service PlayerFacade {
+  rpc UpdateProtocol(UpdateProtocolReq) returns (UpdateProtocolRes);
+  rpc PlatformLogin(PlatformLoginReq) returns (PlatformLoginRes);
+  rpc AccountLogin(AccountLoginReq) returns (AccountLoginRes);
+  rpc AccountReconnect(AccountReconnectReq) returns (AccountReconnectRes);
+  rpc CreateRole(CreateRoleReq) returns (CreateRoleRes);
+  rpc Heartbeat(PlayerHeartbeatReq) returns (PlayerHeartbeatRes);
+  rpc LoadClientData(QueryClientDataReq) returns (QueryClientDataRes);
+  rpc SaveClientData(SaveClientDataReq) returns (SaveClientDataRes);
+  rpc ChangeName(ChangeNameReq) returns (ChangeNameRes);
+  rpc QueryPlayerDetails(QueryPlayerDetailsReq) returns (QueryPlayerDetailsRes);
+  rpc GrantReward(GrantRewardReq) returns (GrantRewardRes);
+}
+
+message UpdateProtocolReq {
+  dldl.SessionMeta session = 1;
+  string protocol_version = 2;
+}
+
+message UpdateProtocolRes {
+  dldl.BaseResult result = 1;
+  string protocol_version = 2;
+  bytes protocol_content = 3;
+}
+
+message PlatformLoginReq {
+  dldl.SessionMeta session = 1;
+  string platform = 2;
+  int32 server_id = 3;
+  string account = 4;
+  string mobile = 5;
+  string os = 6;
+  string imei = 7;
+  string pid = 8;
+  string gid = 9;
+  string ext = 10;
+  string sign = 11;
+  string version = 12;
+  string os_version = 13;
+  int32 net_type = 14;
+  string phone_brand = 15;
+  int32 emulator = 16;
+  string adid = 17;
+  bool skip_init_story = 18;
+  string language_code = 19;
+  bool main_city = 20;
+}
+
+message AccountLoginReq {
+  dldl.SessionMeta session = 1;
+  int32 server_id = 2;
+  string account = 3;
+  string language_code = 4;
+  bool skip_init_story = 5;
+  bool main_city = 6;
+}
+
+message PlatformLoginRes {
+  dldl.BaseResult result = 1;
+  uint64 account_id = 2;
+  uint64 role_id = 3;
+  bool create = 4;
+  string relogin_token = 5;
+  dldl.PlayerNameHeadBean player = 6;
+}
+
+message AccountLoginRes {
+  dldl.BaseResult result = 1;
+  uint64 account_id = 2;
+  uint64 role_id = 3;
+  bool create = 4;
+  string relogin_token = 5;
+  dldl.PlayerNameHeadBean player = 6;
+}
+
+message AccountReconnectReq {
+  dldl.SessionMeta session = 1;
+  uint64 user_id = 2;
+  string token = 3;
+  bool enter_battle = 4;
+}
+
+message AccountReconnectRes {
+  dldl.BaseResult result = 1;
+  bool repeat_user = 2;
+  string relogin_token = 3;
+}
+
+message CreateRoleReq {
+  dldl.SessionMeta session = 1;
+  string role_name = 2;
+  int32 career = 3;
+  int32 gender = 4;
+}
+
+message CreateRoleRes {
+  dldl.BaseResult result = 1;
+  uint64 role_id = 2;
+}
+
+message PlayerHeartbeatReq {
+  dldl.SessionMeta session = 1;
+}
+
+message PlayerHeartbeatRes {
+  dldl.BaseResult result = 1;
+  int64 server_unix_ms = 2;
+}
+
+message QueryClientDataReq {
+  dldl.SessionMeta session = 1;
+}
+
+message QueryClientDataRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.ClientDataVo client_data = 2;
+}
+
+message SaveClientDataReq {
+  dldl.SessionMeta session = 1;
+  repeated dldl.ClientDataVo client_data = 2;
+}
+
+message SaveClientDataRes {
+  dldl.BaseResult result = 1;
+}
+
+message ChangeNameReq {
+  dldl.SessionMeta session = 1;
+  string new_name = 2;
+}
+
+message ChangeNameRes {
+  dldl.BaseResult result = 1;
+  string new_name = 2;
+}
+
+message QueryPlayerDetailsReq {
+  dldl.SessionMeta session = 1;
+  uint64 target_role_id = 2;
+}
+
+message QueryPlayerDetailsRes {
+  dldl.BaseResult result = 1;
+  dldl.PlayerBriefVo brief = 2;
+  dldl.PlayerNameHeadBean profile = 3;
+  repeated dldl.AttributeVo attrs = 4;
+  dldl.PlayerDetailProfile detail = 5;
+}
+
+message GrantRewardReq {
+  dldl.SessionMeta session = 1;
+  uint64 role_id = 2;
+  dldl.RewardPackage reward = 3;
+}
+
+message GrantRewardRes {
+  dldl.BaseResult result = 1;
+  string reward_key = 2;
+}

@@ -1,0 +1,153 @@
+syntax = "proto3";
+
+package dldl.services.login;
+
+option go_package = "dldlserver/proto/dldl/services/login;loginpb";
+
+import "dldl/common.proto";
+
+service AuthService {
+  rpc VerifyPlatformLogin(VerifyPlatformLoginReq) returns (VerifyPlatformLoginRes);
+  rpc CreateLoginTicket(CreateLoginTicketReq) returns (CreateLoginTicketRes);
+  rpc VerifyReconnectToken(VerifyReconnectTokenReq) returns (VerifyReconnectTokenRes);
+  rpc RefreshReconnectToken(RefreshReconnectTokenReq) returns (RefreshReconnectTokenRes);
+}
+
+service ServerListService {
+  rpc QueryServerList(QueryServerListReq) returns (QueryServerListRes);
+  rpc QueryRecommendServers(QueryRecommendServersReq) returns (QueryRecommendServersRes);
+  rpc QueryRoleServers(QueryRoleServersReq) returns (QueryRoleServersRes);
+  rpc QueryZones(QueryZonesReq) returns (QueryZonesRes);
+}
+
+service NoticeService {
+  rpc QueryNotice(QueryNoticeReq) returns (QueryNoticeRes);
+}
+
+message VerifyPlatformLoginReq {
+  string platform = 1;
+  string account = 2;
+  string sign = 3;
+  string pid = 4;
+  string gid = 5;
+  string imei = 6;
+  string client_version = 7;
+  string os = 8;
+}
+
+message VerifyPlatformLoginRes {
+  dldl.BaseResult result = 1;
+  uint64 account_id = 2;
+}
+
+message CreateLoginTicketReq {
+  uint64 account_id = 1;
+  int32 zone_id = 2;
+  uint64 role_id = 3;
+  string protocol_version = 4;
+  string client_version = 5;
+  string client_ip = 6;
+}
+
+message CreateLoginTicketRes {
+  dldl.BaseResult result = 1;
+  string ticket = 2;
+  int64 expire_at_ms = 3;
+}
+
+message VerifyReconnectTokenReq {
+  uint64 account_id = 1;
+  uint64 role_id = 2;
+  int32 zone_id = 3;
+  string token = 4;
+}
+
+message VerifyReconnectTokenRes {
+  dldl.BaseResult result = 1;
+  bool valid = 2;
+}
+
+message RefreshReconnectTokenReq {
+  uint64 account_id = 1;
+  uint64 role_id = 2;
+  int32 zone_id = 3;
+}
+
+message RefreshReconnectTokenRes {
+  dldl.BaseResult result = 1;
+  string token = 2;
+}
+
+message QueryServerListReq {
+  string publisher = 1;
+  string account = 2;
+  string os = 3;
+  string client_version = 4;
+  string server_version = 5;
+  bool is_zip = 6;
+  int32 zone_id = 7;
+}
+
+message ServerInfo {
+  int32 zone_id = 1;
+  int32 server_id = 2;
+  string server_name = 3;
+  string host = 4;
+  int32 port = 5;
+  int32 status = 6;
+  bool recommend = 7;
+  bool has_role = 8;
+}
+
+message QueryServerListRes {
+  dldl.BaseResult result = 1;
+  repeated ServerInfo servers = 2;
+}
+
+message QueryRecommendServersReq {
+  string account = 1;
+}
+
+message QueryRecommendServersRes {
+  dldl.BaseResult result = 1;
+  repeated ServerInfo servers = 2;
+}
+
+message QueryRoleServersReq {
+  string account = 1;
+}
+
+message QueryRoleServersRes {
+  dldl.BaseResult result = 1;
+  repeated ServerInfo servers = 2;
+}
+
+message QueryZonesReq {}
+
+message ZoneInfo {
+  int32 zone_id = 1;
+  string zone_name = 2;
+}
+
+message QueryZonesRes {
+  dldl.BaseResult result = 1;
+  repeated ZoneInfo zones = 2;
+}
+
+message QueryNoticeReq {
+  string gid = 1;
+  string pid = 2;
+}
+
+message NoticeItem {
+  int32 id = 1;
+  string title = 2;
+  string content = 3;
+  int64 start_time_ms = 4;
+  int64 end_time_ms = 5;
+}
+
+message QueryNoticeRes {
+  dldl.BaseResult result = 1;
+  repeated NoticeItem notices = 2;
+}

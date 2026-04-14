@@ -1,0 +1,122 @@
+syntax = "proto3";
+
+package dldl.services.scene;
+
+option go_package = "dldlserver/proto/dldl/services/scene;scenepb";
+
+import "dldl/common.proto";
+
+service SceneFacade {
+  rpc EnterScene(EnterSceneReq) returns (EnterSceneRes);
+  rpc SceneLoadFinish(SceneLoadFinishReq) returns (SceneLoadFinishRes);
+  rpc ChangeScene(ChangeSceneReq) returns (ChangeSceneRes);
+  rpc Move(MoveReq) returns (MoveRes);
+  rpc StopMove(StopMoveReq) returns (StopMoveRes);
+  rpc Jump(JumpReq) returns (JumpRes);
+  rpc StartFly(StartFlyReq) returns (StartFlyRes);
+  rpc Fly(FlyReq) returns (FlyRes);
+  rpc Dash(DashReq) returns (DashRes);
+}
+
+message Point3 {
+  int32 x = 1;
+  int32 y = 2;
+  int32 z = 3;
+}
+
+message EnterSceneReq {
+  dldl.SessionMeta session = 1;
+  int32 map_id = 2;
+  int32 line_id = 3;
+}
+
+message EnterSceneRes {
+  dldl.BaseResult result = 1;
+  int32 map_id = 2;
+  int32 line_id = 3;
+  Point3 position = 4;
+  Point3 direction = 5;
+  bool dungeon = 6;
+}
+
+message SceneLoadFinishReq {
+  dldl.SessionMeta session = 1;
+  int32 map_id = 2;
+}
+
+message SceneLoadFinishRes {
+  dldl.BaseResult result = 1;
+}
+
+message ChangeSceneReq {
+  dldl.SessionMeta session = 1;
+  int32 map_id = 2;
+  int32 line_id = 3;
+}
+
+message ChangeSceneRes {
+  dldl.BaseResult result = 1;
+}
+
+message MoveReq {
+  dldl.SessionMeta session = 1;
+  Point3 current = 2;
+  Point3 destination = 3;
+}
+
+message MoveRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.PushEnvelope pushes = 2;
+}
+
+message StopMoveReq {
+  dldl.SessionMeta session = 1;
+  Point3 current = 2;
+  Point3 direction = 3;
+}
+
+message StopMoveRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.PushEnvelope pushes = 2;
+}
+
+message JumpReq {
+  dldl.SessionMeta session = 1;
+  bool hit_block = 2;
+  Point3 current = 3;
+}
+
+message JumpRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.PushEnvelope pushes = 2;
+}
+
+message StartFlyReq {
+  dldl.SessionMeta session = 1;
+}
+
+message StartFlyRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.PushEnvelope pushes = 2;
+}
+
+message FlyReq {
+  dldl.SessionMeta session = 1;
+  Point3 current = 2;
+}
+
+message FlyRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.PushEnvelope pushes = 2;
+}
+
+message DashReq {
+  dldl.SessionMeta session = 1;
+  Point3 current = 2;
+  Point3 destination = 3;
+}
+
+message DashRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.PushEnvelope pushes = 2;
+}

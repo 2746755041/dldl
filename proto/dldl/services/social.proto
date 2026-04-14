@@ -1,0 +1,268 @@
+syntax = "proto3";
+
+package dldl.services.social;
+
+option go_package = "dldlserver/proto/dldl/services/social;socialpb";
+
+import "dldl/common.proto";
+import "dldl/models.proto";
+
+service ChatFacade {
+  rpc SendChat(SendChatReq) returns (SendChatRes);
+  rpc SendVoiceChat(SendVoiceChatReq) returns (SendVoiceChatRes);
+  rpc SendChatShare(SendChatShareReq) returns (SendChatShareRes);
+  rpc QueryChatInfo(QueryChatInfoReq) returns (QueryChatInfoRes);
+  rpc QueryChatHistory(QueryChatHistoryReq) returns (QueryChatHistoryRes);
+}
+
+service MailFacade {
+  rpc QueryMailList(QueryMailListReq) returns (QueryMailListRes);
+  rpc ReadMail(ReadMailReq) returns (ReadMailRes);
+  rpc ClaimMailReward(ClaimMailRewardReq) returns (ClaimMailRewardRes);
+  rpc RemoveMail(RemoveMailReq) returns (RemoveMailRes);
+}
+
+service GuildFacade {
+  rpc QueryGuildList(QueryGuildListReq) returns (QueryGuildListRes);
+  rpc CreateGuild(CreateGuildReq) returns (CreateGuildRes);
+  rpc QueryGuildDetail(QueryGuildDetailReq) returns (QueryGuildDetailRes);
+  rpc DonateGuild(DonateGuildReq) returns (DonateGuildRes);
+  rpc QueryGuildLog(QueryGuildLogReq) returns (QueryGuildLogRes);
+  rpc SendGuildMail(SendGuildMailReq) returns (SendGuildMailRes);
+}
+
+service TeamFacade {
+  rpc CreateTeam(CreateTeamReq) returns (CreateTeamRes);
+  rpc ApplyTeam(ApplyTeamReq) returns (ApplyTeamRes);
+  rpc QueryTeamList(QueryTeamListReq) returns (QueryTeamListRes);
+  rpc QueryTeamInfo(QueryTeamInfoReq) returns (QueryTeamInfoRes);
+}
+
+message SendChatReq {
+  dldl.SessionMeta session = 1;
+  int32 chat_type = 2;
+  uint64 target_id = 3;
+  int32 notice_id = 4;
+  string client_link = 5;
+  repeated string string_params = 6;
+  repeated string hide_params = 7;
+  repeated int32 int_params = 8;
+  repeated dldl.ChatItemBean items = 9;
+  string param = 10;
+  repeated uint64 player_list = 11;
+  repeated dldl.ItemMuseumBean share_items = 12;
+  int32 face_emoji = 13;
+  dldl.ItemKeyValueBean lineup = 14;
+}
+
+message SendChatRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.PushEnvelope pushes = 2;
+}
+
+message SendVoiceChatReq {
+  dldl.SessionMeta session = 1;
+  int32 chat_type = 2;
+  uint64 target_id = 3;
+  int32 duration = 4;
+  string voice_data_url = 5;
+  string content = 6;
+  int32 voice_type = 7;
+  string param = 8;
+}
+
+message SendVoiceChatRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.PushEnvelope pushes = 2;
+}
+
+message SendChatShareReq {
+  dldl.SessionMeta session = 1;
+  int32 chat_type = 2;
+  uint64 target_id = 3;
+  repeated dldl.RewardPackage share_rewards = 4;
+  dldl.ItemKeyValueBean lineup = 5;
+}
+
+message SendChatShareRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.PushEnvelope pushes = 2;
+}
+
+message QueryChatInfoReq {
+  dldl.SessionMeta session = 1;
+}
+
+message QueryChatInfoRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.PrivateChatPlayerBean offline_list = 2;
+  dldl.ChatPlayerBean player_info = 3;
+}
+
+message QueryChatHistoryReq {
+  dldl.SessionMeta session = 1;
+  int32 chat_type = 2;
+  uint64 target_id = 3;
+  int64 before_ms = 4;
+  int32 limit = 5;
+}
+
+message QueryChatHistoryRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.ChatHistory history = 2;
+}
+
+message QueryMailListReq {
+  dldl.SessionMeta session = 1;
+}
+
+message QueryMailListRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.MailBean mails = 2;
+}
+
+message ReadMailReq {
+  dldl.SessionMeta session = 1;
+  uint64 mail_id = 2;
+}
+
+message ReadMailRes {
+  dldl.BaseResult result = 1;
+}
+
+message ClaimMailRewardReq {
+  dldl.SessionMeta session = 1;
+  uint64 mail_id = 2;
+  string claim_key = 3;
+}
+
+message ClaimMailRewardRes {
+  dldl.BaseResult result = 1;
+  dldl.RewardPackage reward = 2;
+}
+
+message RemoveMailReq {
+  dldl.SessionMeta session = 1;
+  uint64 mail_id = 2;
+}
+
+message RemoveMailRes {
+  dldl.BaseResult result = 1;
+}
+
+message QueryGuildListReq {
+  dldl.SessionMeta session = 1;
+}
+
+message QueryGuildListRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.GuildBean guilds = 2;
+  repeated uint64 apply_list = 3;
+  int64 last_one_key_time = 4;
+  int64 forbid_enter_time = 5;
+}
+
+message CreateGuildReq {
+  dldl.SessionMeta session = 1;
+  string guild_name = 2;
+  int32 badge_id = 3;
+}
+
+message CreateGuildRes {
+  dldl.BaseResult result = 1;
+  uint64 guild_id = 2;
+}
+
+message QueryGuildDetailReq {
+  dldl.SessionMeta session = 1;
+  uint64 guild_id = 2;
+}
+
+message QueryGuildDetailRes {
+  dldl.BaseResult result = 1;
+  dldl.GuildBean guild_bean = 2;
+  int64 fund = 3;
+  dldl.GuildMemberBean my_member_bean = 4;
+  repeated dldl.GuildMemberBean members = 5;
+  int32 notice_alter_times = 6;
+  int32 agent_president = 7;
+  int32 badge_change_times = 8;
+  repeated dldl.GuildExpBean exp_beans = 9;
+  dldl.GuildCommonInfoBean guild_common_info_bean = 10;
+}
+
+message DonateGuildReq {
+  dldl.SessionMeta session = 1;
+  uint64 guild_id = 2;
+  int32 donate_type = 3;
+  string idempotency_key = 4;
+}
+
+message DonateGuildRes {
+  dldl.BaseResult result = 1;
+}
+
+message QueryGuildLogReq {
+  dldl.SessionMeta session = 1;
+  uint64 guild_id = 2;
+}
+
+message QueryGuildLogRes {
+  dldl.BaseResult result = 1;
+  repeated dldl.GuildLogTypeBean logs = 2;
+}
+
+message SendGuildMailReq {
+  dldl.SessionMeta session = 1;
+  uint64 guild_id = 2;
+  string title = 3;
+  string content = 4;
+  dldl.RewardPackage reward = 5;
+}
+
+message SendGuildMailRes {
+  dldl.BaseResult result = 1;
+}
+
+message CreateTeamReq {
+  dldl.SessionMeta session = 1;
+  int32 target_type = 2;
+  uint64 target_id = 3;
+}
+
+message CreateTeamRes {
+  dldl.BaseResult result = 1;
+  uint64 team_id = 2;
+}
+
+message ApplyTeamReq {
+  dldl.SessionMeta session = 1;
+  uint64 team_id = 2;
+}
+
+message ApplyTeamRes {
+  dldl.BaseResult result = 1;
+}
+
+message QueryTeamListReq {
+  dldl.SessionMeta session = 1;
+  int32 target_type = 2;
+}
+
+message QueryTeamListRes {
+  dldl.BaseResult result = 1;
+  int32 type = 2;
+  int32 dungeon_id = 3;
+  repeated dldl.TeamVo teams = 4;
+}
+
+message QueryTeamInfoReq {
+  dldl.SessionMeta session = 1;
+  uint64 team_id = 2;
+}
+
+message QueryTeamInfoRes {
+  dldl.BaseResult result = 1;
+  dldl.TeamVo team_vo = 2;
+  bool update = 3;
+}

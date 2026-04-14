@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package dldl.services.rank;
+
+option go_package = "dldlserver/proto/dldl/services/rank;rankpb";
+
+import "dldl/common.proto";
+import "dldl/models.proto";
+
+service RankFacade {
+  rpc QueryRankList(QueryRankListReq) returns (QueryRankListRes);
+}
+
+message QueryRankListReq {
+  dldl.SessionMeta session = 1;
+  string rank_type = 2;
+  string sub_type = 3;
+  int32 limit = 4;
+}
+
+message RankEntry {
+  int32 rank_no = 1;
+  uint64 owner_id = 2;
+  int64 score = 3;
+  dldl.PlayerNameHeadBean player = 4;
+  dldl.GuildBean guild = 5;
+}
+
+message QueryRankListRes {
+  dldl.BaseResult result = 1;
+  repeated RankEntry entries = 2;
+}

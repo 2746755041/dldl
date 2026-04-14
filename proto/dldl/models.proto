@@ -1,0 +1,580 @@
+syntax = "proto3";
+
+package dldl;
+
+option go_package = "dldlserver/proto/dldl;dldlpb";
+
+import "google/protobuf/struct.proto";
+
+message WholePeopleTitleBriefBean {
+  string battle_area = 1;
+  int32 rank = 2;
+  int32 battle_area_type = 3;
+  int32 division = 4;
+  int32 show = 5;
+}
+
+message GrandTournamentTitleBriefBean {
+  int32 division = 1;
+  int32 area_id = 2;
+  int32 county_rank = 3;
+  int32 area_rank = 4;
+  int32 ring = 5;
+  bool enter_elite = 6;
+  bool elite_core = 7;
+  int64 activity_open_time_snapshot = 8;
+  repeated string client_info = 9;
+}
+
+message PlayerNameBean {
+  int32 server_id = 1;
+  uint64 player_id = 2;
+  string player_name = 3;
+  int32 head = 4;
+}
+
+message PlayerNameHeadBean {
+  PlayerNameBean name_bean = 1;
+  int32 head = 2;
+  int32 head_frame = 3;
+  int32 head_frame_change = 4;
+  int32 appearance = 5;
+  int32 level = 6;
+  uint64 guild_id = 7;
+  string guild_name = 8;
+  int32 guild_badge = 9;
+  int32 title = 10;
+  bool online = 11;
+  string server_name = 12;
+  int32 vip_level = 13;
+  bool vip_show = 14;
+  WholePeopleTitleBriefBean whole_people_title_brief_bean = 15;
+  int32 god_primary = 16;
+  int32 god_secondary = 17;
+  string org_server_name = 18;
+  int32 role_title_id = 19;
+  bool brave_back = 20;
+  int32 fh_lv = 21;
+  GrandTournamentTitleBriefBean grand_tournament_title_brief_bean = 22;
+  repeated int32 refine_list = 23;
+  int32 city_interface = 24;
+}
+
+message PlayerMiniVo {
+  PlayerNameHeadBean name_head_bean = 1;
+  int64 fight_power = 2;
+  int64 brace_fight_power = 3;
+  bool is_robot = 4;
+}
+
+message PlayerBriefVo {
+  PlayerMiniVo mini_vo = 1;
+  int64 last_login_time = 2;
+  int64 last_logout_time = 3;
+  int64 like_num = 4;
+}
+
+message ClientDataVo {
+  int32 key = 1;
+  string value = 2;
+}
+
+message ItemKeyValueBean {
+  int32 item_prototype = 1;
+  int32 num = 2;
+}
+
+message MuseumEntity {
+  uint64 id = 1;
+  int32 prototype = 2;
+  int64 num = 3;
+  bool bound = 4;
+  int32 level = 5;
+  int32 star = 6;
+  google.protobuf.Struct ext = 7;
+}
+
+message ItemMuseumBean {
+  repeated MuseumEntity icons = 1;
+  repeated MuseumEntity items = 2;
+  repeated MuseumEntity soul_rings = 3;
+  repeated MuseumEntity cards = 4;
+  repeated MuseumEntity soul_bones = 5;
+  repeated MuseumEntity hidden_weapons = 6;
+  repeated MuseumEntity god_equipment_beans = 7;
+  repeated MuseumEntity soul_guides = 8;
+  repeated MuseumEntity god_bone_beans = 9;
+  repeated MuseumEntity god_hood_beans = 10;
+  repeated MuseumEntity soul_ghost_beans = 11;
+  repeated MuseumEntity divine_artifact_beans = 12;
+  repeated MuseumEntity divine_artifact_gem_beans = 13;
+  repeated MuseumEntity soul_core_list = 14;
+  repeated MuseumEntity soul_eddy_list = 15;
+  repeated MuseumEntity monster_origin_beans = 16;
+  repeated MuseumEntity god_monster_beans = 17;
+  repeated MuseumEntity god_mental_beans = 18;
+  repeated MuseumEntity god_mental_piece_beans = 19;
+  repeated MuseumEntity deities_rules = 20;
+  repeated MuseumEntity six_realmses = 21;
+}
+
+message ChatItemBean {
+  int32 type = 1;
+  uint64 item_id = 2;
+}
+
+message ChatPlayerBean {
+  PlayerNameHeadBean name_head_bean = 1;
+  uint64 player_id = 2;
+  string name = 3;
+  int32 head_frame = 4;
+  int32 level = 5;
+  int32 server = 6;
+  string server_name = 7;
+  int32 vip_level = 8;
+  bool vip_show = 9;
+  int32 appearance = 10;
+  WholePeopleTitleBriefBean whole_people_title_brief_bean = 11;
+  bool brave_back = 12;
+  GrandTournamentTitleBriefBean grand_tournament_title_brief_bean = 13;
+  int32 chat_bubble = 14;
+}
+
+message ChatBean {
+  int32 notice_id = 1;
+  string client_link = 2;
+  repeated string string_params = 3;
+  repeated int32 int_params = 4;
+  repeated string hide_params = 5;
+  ItemMuseumBean item_infos = 6;
+  string param = 7;
+  repeated PlayerNameBean player_name_params = 8;
+  int32 face_emoji = 9;
+  int64 send_msg_time = 10;
+}
+
+message PrivateChatVoiceBean {
+  uint64 voice_id = 1;
+  int32 duration = 2;
+  string voice_data_url = 3;
+  int32 voice_type = 4;
+  string content = 5;
+}
+
+message PrivateChatOfflineBean {
+  ChatBean chat_bean = 1;
+  int64 time = 2;
+  PrivateChatVoiceBean voice_bean = 3;
+  bool mark_read = 4;
+  bool self_send = 5;
+}
+
+message PrivateChatPlayerBean {
+  ChatPlayerBean player_info = 1;
+  repeated PrivateChatOfflineBean list = 2;
+}
+
+message LineupReferenceBean {
+  int32 lineup_id = 1;
+  int32 formation_type = 2;
+  string name = 3;
+  PlayerNameHeadBean source = 4;
+  bool select = 5;
+  repeated MuseumEntity card_list = 6;
+}
+
+message ChatHistory {
+  int32 type = 1;
+  ChatBean chat_bean = 2;
+  PrivateChatVoiceBean voice_bean = 3;
+  int64 send_msg_time = 4;
+}
+
+message MailGlobalBean {
+  int32 system_id = 1;
+  repeated string string_params = 2;
+  repeated int32 int_params = 3;
+}
+
+message MailBean {
+  uint64 id = 1;
+  MailGlobalBean title = 2;
+  MailGlobalBean content = 3;
+  int32 type = 4;
+  bool mail_read = 5;
+  bool already_reward = 6;
+  int64 send_time = 7;
+  int64 overdue_time = 8;
+  ItemMuseumBean item_museum = 9;
+  PlayerNameHeadBean sender = 10;
+  int32 sender_guild_position = 11;
+  string sender_guild_group_name = 12;
+  bool brave_back_mail = 13;
+}
+
+message GuildBean {
+  uint64 id = 1;
+  string name = 2;
+  int32 badge = 3;
+  int32 level = 4;
+  int32 members = 5;
+  uint64 president_id = 6;
+  string president_name = 7;
+  int32 min_level = 8;
+  int32 min_score = 9;
+  string declaration = 10;
+  string president_declaration = 11;
+  string notice = 12;
+  int32 expired_maintenance_day = 13;
+  int64 forbid_enter_timestamp = 14;
+}
+
+message GuildApplyBean {
+  uint64 player_id = 1;
+  string player_name = 2;
+  int32 server = 3;
+  int32 level = 4;
+  int64 fight_power = 5;
+}
+
+message GuildMemberBean {
+  uint64 player_id = 1;
+  string name = 2;
+  int32 position = 3;
+  int32 level = 4;
+  int64 fight_power = 5;
+  int64 today_contribution = 6;
+  int64 contribution = 7;
+  int64 history_contribution = 8;
+  int64 activation = 9;
+  int64 history_activation = 10;
+  bool online = 11;
+  int64 logout_time = 12;
+  int32 god_primary = 13;
+  int32 god_secondary = 14;
+  PlayerNameHeadBean player_name_head_bean = 15;
+}
+
+message GuildExpBean {
+  int32 type = 1;
+  int64 value = 2;
+}
+
+message GuildCommonInfoBean {
+  int32 use_guild_mail = 1;
+  bool can_use_guild_mail = 2;
+  bool can_use_guild_order = 3;
+}
+
+message GuildLogBean {
+  int64 time = 1;
+  MailGlobalBean logs = 2;
+}
+
+message GuildLogTypeBean {
+  int32 type = 1;
+  repeated GuildLogBean list = 2;
+}
+
+message GuildActivationInfo {
+  int32 id = 1;
+  int64 progress = 2;
+}
+
+message GuildActivationRewardBean {
+  int32 type = 1;
+  int32 activation = 2;
+  int32 item_prototype_id = 3;
+  int32 item_count = 4;
+}
+
+message GuildBranchBean {
+  int32 branch_type = 1;
+  PlayerNameHeadBean branch_master_id = 2;
+  int32 level = 3;
+}
+
+message GuildMedicineHoleBean {
+  int32 hole_id = 1;
+  int32 medicine_id = 2;
+  int32 plant_count = 3;
+  int64 start_time = 4;
+  PlayerNameHeadBean watering_player = 5;
+  repeated uint64 cards = 6;
+  int32 obtain_water_count = 7;
+  bool need_water = 8;
+}
+
+message GuildMedicineBean {
+  int32 hole_id = 1;
+  int32 medicine = 2;
+  int32 watering_count = 3;
+  PlayerNameHeadBean player_info = 4;
+  int64 start_time = 5;
+  bool has_water = 6;
+}
+
+message TeamMemberVo {
+  PlayerMiniVo player_mini_vo = 1;
+  int32 dungeon_prototype_id = 2;
+  int32 type = 3;
+  int32 index = 4;
+  int32 state = 5;
+  bool hosting = 6;
+  bool help = 7;
+  bool online = 8;
+  int32 battle_id = 9;
+  int32 position = 10;
+  repeated int32 param_list = 11;
+  int32 int_param = 12;
+}
+
+message TeamVo {
+  uint64 id = 1;
+  int32 type = 2;
+  int32 dungeon_id = 3;
+  bool freedom_apply = 4;
+  int64 fight_power_limit = 5;
+  repeated TeamMemberVo members = 6;
+}
+
+message TeamInviteVo {
+  int64 invite_time = 1;
+  PlayerBriefVo player_brief_vo = 2;
+}
+
+message AttributeVo {
+  int32 type = 1;
+  int64 value = 2;
+}
+
+message CardMiniVo {
+  uint64 id = 1;
+  int32 prototype = 2;
+  int32 appearance = 3;
+  int64 fight_power = 4;
+  int32 quality = 5;
+  int64 speed = 6;
+  int32 level = 7;
+  int32 star = 8;
+  int32 evolution_id = 9;
+  int32 spp_head_frame = 10;
+}
+
+message CardFormationExtraAttrVo {
+  uint64 id = 1;
+  int64 update_fight_power = 2;
+  repeated AttributeVo update_attrs = 3;
+}
+
+message SoulLinkVo {
+  uint64 card_id = 1;
+  int32 card_model_id = 2;
+  int32 quality = 3;
+  int32 appearance = 4;
+}
+
+message CardBriefVo {
+  uint64 id = 1;
+  int32 prototype = 2;
+  int64 fight_power = 3;
+  int32 level = 4;
+  int32 star = 5;
+  int32 quality = 6;
+  SoulLinkVo soul_link_vo = 7;
+  int32 appearance = 8;
+  int32 card_advanced_star = 9;
+  int32 evolution_id = 10;
+  bool evo_core_active = 11;
+  int32 spp_head_frame = 12;
+}
+
+message TeamFormationVo {
+  PlayerMiniVo player_mini_vo = 1;
+  repeated CardMiniVo card_lists = 2;
+  int64 score = 3;
+  int32 position = 4;
+  bool is_addition = 5;
+  repeated CardFormationExtraAttrVo extra_attr_vos = 6;
+}
+
+message InstanceBattleCardRewardBean {
+  uint64 card_id = 1;
+  int32 card_model_id = 2;
+  int32 previous_level = 3;
+  int64 previous_exp = 4;
+  int64 previous_physical_power = 5;
+  int64 add_exp = 6;
+  int32 post_level = 7;
+  int64 post_exp = 8;
+  int64 post_physical_power = 9;
+  int64 config_exp = 10;
+  int32 appearance = 11;
+  int64 poseidon_assist_add_exp = 12;
+}
+
+message BattleSweepBean {
+  int32 battle_id = 1;
+  InstanceBattleCardRewardBean player_reward = 2;
+  repeated InstanceBattleCardRewardBean card_reward_bean_list = 3;
+  ItemMuseumBean items = 4;
+  ItemMuseumBean daily_rewards = 5;
+}
+
+message BattleDailyRewardBean {
+  int32 battle_type = 1;
+  int32 count = 2;
+}
+
+message DailyBattleTypeVo {
+  int32 type = 1;
+  int32 times = 2;
+  int32 buy_times = 3;
+  int32 item_times = 4;
+  int32 find_back_times = 5;
+}
+
+message GameSetBattleEffectsVo {
+  uint64 id = 1;
+  int32 group = 2;
+  int32 enter_effect_using = 3;
+  int32 defeat_effect_using = 4;
+  bool hosting = 5;
+}
+
+message ShareCardVo {
+  uint64 card_id = 1;
+  int64 hp = 2;
+  int64 max_hp = 3;
+  bool die = 4;
+}
+
+message SkillVo {
+  int32 skill_id = 1;
+  int32 cd = 2;
+  int32 cost = 3;
+}
+
+message BuffVo {
+  uint64 buff_id = 1;
+  uint64 origin_id = 2;
+  int32 skill_level = 3;
+  int32 model_id = 4;
+  int32 overlay = 5;
+  int32 ring = 6;
+}
+
+message IntKeyValueBean {
+  int32 key = 1;
+  int32 value = 2;
+}
+
+message CardVo {
+  uint64 card_id = 1;
+  int32 row_type = 2;
+  int32 index = 3;
+  bool soul_link = 4;
+  uint64 battle_id = 5;
+  bool die = 6;
+  int32 model_id = 7;
+  int32 quality = 8;
+  int32 appearance = 9;
+  int32 monster_id = 10;
+  int32 level = 11;
+  int32 auto_skill = 12;
+  int32 auto_skill2 = 13;
+  repeated SkillVo skills = 14;
+  repeated BuffVo buffs = 15;
+  repeated AttributeVo attribute_vos = 16;
+  repeated int32 soul_ring_years = 17;
+  repeated int32 deify_ring_index_list = 18;
+  bool ring8_awaken = 19;
+  bool ring9_awaken = 20;
+  int32 soul_heart_skill_id = 21;
+  int32 soul_heart_skill_bone_star = 22;
+  int32 soul_heart_lev = 23;
+  int32 appearance_buddha_active = 24;
+  repeated int32 card_royal_info = 25;
+  int32 title_level = 26;
+  repeated IntKeyValueBean god_fh_titles = 27;
+  repeated int32 collections = 28;
+}
+
+message GroupCardVo {
+  int32 group = 1;
+  repeated CardVo cards = 2;
+}
+
+message BattleVo {
+  uint64 id = 1;
+  int32 group = 2;
+  uint64 prior_target_id = 3;
+  uint64 prior_self_id = 4;
+  bool is_auto = 5;
+  int32 speed = 6;
+}
+
+message MonitorBattleTriggerVO {
+  uint64 card_id = 1;
+  repeated int32 trigger_skill = 2;
+  repeated int32 trigger_buff = 3;
+}
+
+message MonitorCardAttributeVO {
+  uint64 card_id = 1;
+  repeated AttributeVo attrs = 2;
+  string damage1 = 3;
+  string damage2 = 4;
+  string hurt1 = 5;
+  string hurt2 = 6;
+}
+
+message MonitorRoundVO {
+  int32 ring_num = 1;
+  int32 card_ring_num = 2;
+  uint64 current_unit_id = 3;
+  bool control_before = 4;
+  bool control_end = 5;
+  int32 friend_ct_num = 6;
+  int32 friend_st_num = 7;
+  int32 releas_skill = 8;
+  repeated int32 states = 9;
+  repeated MonitorBattleTriggerVO trigger_data = 10;
+  repeated MonitorCardAttributeVO card_attrs = 11;
+}
+
+message BattleSnapshot {
+  BattleVo battle = 1;
+  repeated GroupCardVo groups = 2;
+  repeated MonitorRoundVO monitor_rounds = 3;
+}
+
+message BattleLineup {
+  repeated GroupCardVo groups = 1;
+  repeated GameSetBattleEffectsVo effects = 2;
+  repeated ShareCardVo share_cards = 3;
+}
+
+message PlayerDetailProfile {
+  PlayerNameHeadBean player_name_head_bean = 1;
+  int64 fight_power = 2;
+  string signature = 3;
+  int64 like_num = 4;
+  int32 soul_battle_badge = 5;
+  int32 soul_road_now = 6;
+  int32 soul_road_count = 7;
+  repeated CardBriefVo cards = 8;
+  repeated int32 achievement_shows = 9;
+  repeated int32 labels = 10;
+  string belonging_to = 11;
+  int32 belonging_int_value = 12;
+  string server_name = 13;
+  string org_server_name = 14;
+  int32 role_active_id = 15;
+  int32 pet_show = 16;
+  int32 card_frame = 17;
+  int32 card_background = 18;
+  int64 god_origin = 19;
+  int32 hundred_faces_scroll_exp = 20;
+  int32 hundred_faces_scroll_level = 21;
+}
